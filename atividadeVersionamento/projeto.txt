@@ -1,0 +1,10 @@
+-Projeto de Controle de Versões
+
+Projeto de Controle de Versões
+Responsável: Ana Luiza
+Curso: Programador FullStack
+
+Cronograma:
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
